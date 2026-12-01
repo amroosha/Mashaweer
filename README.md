@@ -1,0 +1,1 @@
+This will be a full-stack project with a working database, mobile app and an AI agent for organizing family needs or everyday tasks.
